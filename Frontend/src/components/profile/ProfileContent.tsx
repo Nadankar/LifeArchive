@@ -6,6 +6,7 @@ import { Image, Pressable, Text, View } from "react-native";
 function ProfileHeader() {
     const router = useRouter();
     const { logout } = useAuth();
+    const {user}=useAuth();
 
     const features = [
         {
@@ -83,11 +84,11 @@ function ProfileHeader() {
 
                     <View className="ml-4 flex-1">
                         <Text className="text-lg font-bold text-[#352C27]">
-                            Sakshi Nadankar
+                           {user?.name}
                         </Text>
 
                         <Text className="mt-1 text-sm text-[#8A7C72]">
-                            sakshi@gmail.com
+                            {user?.email}
                         </Text>
 
                         <Pressable className="mt-2 self-start">

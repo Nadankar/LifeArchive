@@ -27,7 +27,7 @@ type ViewToggleColor={
        accentColor:string
 }
 
-function Viewtoggle({accentColor}:ViewToggleColor) {
+function ViewToggle({accentColor}:ViewToggleColor) {
     return (
         <View className="flex-row items-center gap-2">
 
@@ -43,4 +43,4 @@ function Viewtoggle({accentColor}:ViewToggleColor) {
     );
 }
 
-export default Viewtoggle;
+export default ViewToggle;

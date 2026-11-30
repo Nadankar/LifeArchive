@@ -1,7 +1,9 @@
 
+import { useAuth } from "@/context/AuthContext";
 import { Text, View } from "react-native";
 
 function Header() {
+  const {user}=useAuth();
   return (
     <View className="px-5 pt-4 pb-5">
       <Text
@@ -13,7 +15,7 @@ function Header() {
         }}
         className="text-center mt-10"
       >
-        Hello, Sakshi !
+        Hello, {user?.name ?? "there"}!
       </Text>
     </View>
   );
